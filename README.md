@@ -15,6 +15,25 @@ Click on a project to view the full analysis and methodology.
 
 [View Project Details](./01-concrete-strength-analysis/methodology.md) | [Download Workbook](./01-concrete-strength-analysis/concrete_analysis.xlsx)
 
+### 📊 Workbook Preview
+The `concrete_analysis.xlsx` file contains 4 interactive worksheets:
+
+#### 1. KPIs Dashboard
+High-level summary of performance, cost, and efficiency gains.
+![KPIs Dashboard](./assets/images/kpi_dashboard_screenshot.png)
+
+#### 2. Charts & Visualizations
+Visual representation of strength trends and cost-benefit analysis.
+![Charts](./assets/images/charts_screenshot.png)
+
+#### 3. Pivot Summary
+Cleanly aggregated data for comparative analysis.
+![Pivot Summary](./assets/images/pivot_summary_screenshot.png)
+
+#### 4. Raw Data
+The complete dataset with conditional formatting and data validation.
+![Raw Data](./assets/images/raw_data_screenshot.png)
+
 ---
 
 ### 2. ⏳ Future Project: Sales Forecasting (Placeholder)
