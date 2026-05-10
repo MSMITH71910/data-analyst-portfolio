@@ -36,7 +36,22 @@ The complete dataset with conditional formatting and data validation.
 
 ---
 
-### 2. ⏳ Future Project: Sales Forecasting (Placeholder)
+### 2. 👨‍👩‍👧‍👦 Family Budget Tracker (Personal Finance)
+**Business Problem:** Monitor daily household spending against monthly limits, track savings goals, and visualize spending trends.
+
+**Key Results:**
+* **Real-time tracking** of spendable income and daily limits.
+* **Automated alerts** for categories approaching or exceeding budget.
+* **What-If analysis** to simulate savings impacts from lifestyle changes.
+
+[View Project Details](./02-family-budget-tracker/methodology.md) | [Download Workbook](./02-family-budget-tracker/family_budget_tracker.xlsx)
+
+#### Dashboard Preview
+![Budget Dashboard](./assets/images/budget_dashboard_preview.png)
+
+---
+
+### 3. ⏳ Future Project: Sales Forecasting (Placeholder)
 *Regression analysis to predict quarterly revenue.*
 
 ---
