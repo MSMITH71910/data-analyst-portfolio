@@ -51,8 +51,24 @@ The complete dataset with conditional formatting and data validation.
 
 ---
 
-### 3. ⏳ Future Project: Sales Forecasting (Placeholder)
-*Regression analysis to predict quarterly revenue.*
+### 3. 👣 Bigfoot Sighting Reports Analysis (Large Dataset)
+**Business Problem:** Analyze over 5,000 historical Bigfoot sighting reports to identify geographic hotspots, seasonal trends, and historical patterns for the BFRO.
+
+**Key Results:**
+* **Washington State** identified as the primary hotspot with over 600 unique sightings.
+* **Seasonal Peak:** Analysis confirms **Summer** as the most active season (37% of reports).
+* **Data Processing:** Cleaned 5,000+ records, handled missing geographic data, and standardized classifications.
+
+[View Project Details](./03-bigfoot-sighting-analysis/methodology.md) | [Download Workbook](./03-bigfoot-sighting-analysis/bfro_reports_final.xlsx)
+
+#### Analysis Preview
+The `bfro_reports_final.xlsx` workbook includes:
+* **Interactive Dashboard:** Geographic and temporal trends.
+![Bigfoot Dashboard](./03-bigfoot-sighting-analysis/assets/images/dashboard_preview.png)
+* **State Analysis:** Distribution of sightings across the US.
+![State Analysis](./03-bigfoot-sighting-analysis/assets/images/state_analysis_preview.png)
+* **Seasonal Trends:** Peak activity during summer months.
+![Seasonal Trends](./03-bigfoot-sighting-analysis/assets/images/seasonal_analysis_preview.png)
 
 ---
 
@@ -60,4 +76,4 @@ The complete dataset with conditional formatting and data validation.
 - **Portfolio Repository:** [github.com/MSMITH71910/data-analyst-portfolio](https://github.com/MSMITH71910/data-analyst-portfolio)
 - **LinkedIn:** [linkedin.com/in/michaelrsmith](https://linkedin.com/in/michaelrsmith)
 
-*Last updated: May 2026*
+*Last updated: May 2026 (Added Bigfoot Sighting Analysis)*
